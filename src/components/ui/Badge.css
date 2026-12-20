@@ -1,0 +1,5 @@
+.badge { display: inline-block; padding: 3px 10px; border: 1px solid var(--border); border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.badge-positive { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+.badge-warning { background: var(--plum-soft); color: var(--text); border-color: var(--plum); }
+.badge-negative { background: var(--danger-bg); color: var(--danger); border-color: var(--danger); }
+.badge-neutral { background: var(--hover); color: var(--muted); }

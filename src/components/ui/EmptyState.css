@@ -1,0 +1,3 @@
+.empty { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 64px 24px; background: var(--surface); border: 1px dashed var(--border); border-radius: var(--radius); text-align: center; }
+.empty h2 { font-size: 18px; }
+.empty p { max-width: 420px; color: var(--muted); }

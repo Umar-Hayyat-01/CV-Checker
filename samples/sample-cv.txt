@@ -1,0 +1,27 @@
+Ayesha Khan
+ayesha.khan@example.com
++92 300 1234567
+linkedin.com/in/ayeshakhan
+
+Professional Summary
+BS Information Technology student and part-time teacher with experience teaching physics and mathematics. Skilled in JavaScript, React and Python with strong communication skills.
+
+Education
+BS Information Technology, University of Education, 2022 - Present, CGPA 3.6
+Intermediate (FSc Pre-Medical), 2020 - 2022
+
+Work Experience
+Teacher, City Academy, Jan 2024 - Present
+- Taught 40 students physics and chemistry for matric and intermediate classes
+- Developed lesson plans and improved average test scores by 15%
+- Mentored students and managed classroom activities
+
+Projects
+Document Assistant: Built a React web app with Node.js and MongoDB for uploading files and chatting.
+Portfolio Website: Designed a responsive website with HTML, CSS and JavaScript.
+
+Skills
+JavaScript, React, Python, HTML, CSS, Git, Communication, Teamwork, Time management
+
+Certifications
+Google IT Support Certificate, 2023

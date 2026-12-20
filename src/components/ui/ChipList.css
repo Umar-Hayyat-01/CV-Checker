@@ -1,0 +1,4 @@
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.chip { padding: 4px 12px; background: var(--hover); border: 1px solid var(--border); border-radius: 999px; font-size: 13px; }
+.chip-muted { background: transparent; color: var(--muted); border-style: dashed; }
+.chip-empty { color: var(--muted); font-size: 14px; }

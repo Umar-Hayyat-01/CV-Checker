@@ -1,0 +1,9 @@
+.app-layout { min-height: 100%; }
+.app-overlay { position: fixed; inset: 0; z-index: 10; background: rgba(43, 43, 46, 0.4); }
+.app-topbar { display: flex; align-items: center; gap: 8px; padding: 10px 16px; background: var(--surface); border-bottom: 1px solid var(--border); font-weight: 700; }
+.app-content { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }
+@media (min-width: 900px) {
+  .app-main { margin-left: 240px; }
+  .app-topbar { display: none; }
+  .app-content { padding: 40px 32px 64px; }
+}

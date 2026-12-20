@@ -1,0 +1,5 @@
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 24px; }
+.card-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+.card-head h2 { font-size: 16px; }
+.card-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.card + .card { margin-top: 20px; }

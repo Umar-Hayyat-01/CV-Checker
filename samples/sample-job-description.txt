@@ -1,0 +1,11 @@
+We are looking for a Junior Web Developer to join our team.
+Responsibilities:
+- Build responsive web applications using React and JavaScript
+- Work with REST APIs and databases such as PostgreSQL
+- Collaborate with designers and product managers using Agile methods
+- Write clean, tested code and use Git for version control
+Requirements:
+- Bachelor's degree in Computer Science or Information Technology
+- 2+ years of experience in web development
+- Strong communication and problem solving skills
+- Experience with TypeScript and Docker is a plus

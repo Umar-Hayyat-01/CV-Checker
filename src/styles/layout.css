@@ -1,0 +1,13 @@
+.stack { display: flex; flex-direction: column; gap: 20px; }
+.grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.rings { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); justify-items: center; }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.muted { color: var(--muted); font-size: 14px; }
+.subhead { margin: 16px 0 8px; font-size: 14px; font-weight: 600; }
+.subhead:first-child { margin-top: 0; }
+.big-text { font-size: 22px; font-weight: 700; letter-spacing: -0.01em; }
+.evidence { margin-top: 4px; color: var(--muted); font-size: 13px; }
+.history-item { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 16px 0; border-bottom: 1px solid var(--border); }
+.history-item:last-child { border-bottom: 0; }
+.history-meta { display: flex; gap: 12px; flex-wrap: wrap; color: var(--muted); font-size: 13px; }
+.report-actions { display: flex; gap: 8px; flex-wrap: wrap; }

@@ -1,0 +1,4 @@
+.alert { display: flex; align-items: flex-start; gap: 10px; padding: 12px 14px; margin-bottom: 16px; border: 1px solid var(--border); border-radius: 10px; font-size: 14px; }
+.alert svg { flex-shrink: 0; margin-top: 2px; }
+.alert-error { background: var(--danger-bg); color: var(--danger); border-color: var(--danger); }
+.alert-info { background: var(--hover); color: var(--text); }
